@@ -1,0 +1,12 @@
+# Kanban Board: FitnessTracker "Log a Run"
+
+WIP limit for In Progress: 1. A second card cannot move into
+In Progress until the first card is in Done.
+
+| Backlog | In Progress (WIP 1) | Testing | Done |
+|---------|---------------------|---------|------|
+| Implement Run Logging Scenarios | | | |
+
+## Board history
+
+- Card "Implement Run Logging Scenarios" added to Backlog.
